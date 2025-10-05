@@ -1,0 +1,14 @@
+{
+  "name": "roomies",
+  "private": true,
+  "version": "0.0.1",
+  "license": "MIT",
+  "workspaces": [
+    "apps/web"
+  ],
+  "scripts": {
+    "dev": "npm run -w apps/web dev",
+    "build": "npm run -w apps/web build",
+    "preview": "npm run -w apps/web preview"
+  }
+}

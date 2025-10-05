@@ -1,0 +1,17 @@
+# Node
+node_modules
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Builds
+/dist
+apps/web/dist
+
+# Environment
+.env
+.env.*
+
+# macOS
+.DS_Store
